@@ -75,6 +75,7 @@ pub async fn find_duplicates(path: String) -> Result<ResultMap, String> {
         thread_handles.push(handle);
     }
 
+    //검사 결과 핸들
     for handle in thread_handles {
         handle.join().unwrap();
     }

@@ -2,7 +2,6 @@ import { open } from "@tauri-apps/plugin-dialog";
 import "./App.css";
 import { invoke } from "@tauri-apps/api/core";
 import { useState, useEffect } from "react";
-import { getCurrentWebview } from "@tauri-apps/api/webview";
 import { PhysicalSize } from "@tauri-apps/api/dpi";
 import { Window } from "@tauri-apps/api/window";
 
@@ -65,7 +64,7 @@ function App() {
   if (found.length !== 0) {
     return (
       <div className="container mx-auto p-4 h-screen flex flex-col">
-        <div className="flex-shrink-0">
+        <div className="shrink-0">
           <button
             className="bg-primary font-bold rounded-md cursor-pointer hover:bg-primary/70 transition-colors duration-300 px-5 py-2 mb-4"
             onClick={handleBack}
@@ -74,7 +73,7 @@ function App() {
           </button>
           <h1 className="text-2xl font-bold mb-4">Found Duplicate Files</h1>
         </div>
-        <div className="overflow-auto flex-grow">
+        <div className="overflow-auto grow">
           <table className="min-w-full divide-y divide-gray-200">
             <thead className="bg-gray-50 sticky top-0">
               <tr>
